@@ -1,0 +1,2 @@
+System.register([],function(e,t){"use strict";return{execute:function(){var e=document.createElement("style");e.textContent="body{background:#f5f5f5;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;padding:2rem}h1{color:#e44d26}img{width:120px;margin-top:1rem}\n/*$vite$:1*/",document.head.appendChild(e),document.getElementById("greeting").textContent="Hello from ".concat("Vite","!"),document.getElementById("logo").src="/assets/logo-DRwCP4n7.svg"}}});
+//# sourceMappingURL=index-legacy-BvHdH_07.js.map
